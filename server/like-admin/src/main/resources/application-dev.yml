@@ -1,0 +1,54 @@
+# 项目配置
+like:
+  upload-directory: /www/uploads/likeadmin-java/ # 上传目录
+
+# 框架配置
+spring:
+#  # 数据源配置
+  datasource:
+    url: jdbc:mysql://localhost:3306/petbox?useUnicode=true&characterEncoding=UTF-8&autoReconnect=true&useSSL=false
+    type: com.zaxxer.hikari.HikariDataSource # 数据源类型
+    driver-class-name: com.mysql.jdbc.Driver # MySql的驱动
+    username: root # 数据库账号
+    password: 123456 # 数据库密码
+
+  # 数据源配置
+#  datasource:
+#    url: jdbc:mysql://localhost:3306/jdbc_study?useUnicode=true&characterEncoding=UTF-8&autoReconnect=true&useSSL=false
+#    type: com.zaxxer.hikari.HikariDataSource # 数据源类型
+#    driver-class-name: com.mysql.jdbc.Driver # MySql的驱动
+#    username: root # 数据库账号
+#    password: 123456 # 数据库密码
+#  datasource:
+#    url: jdbc:mysql://192.168.199.2:33306/sw?useUnicode=true&characterEncoding=utf-8&serverTimezone=UTC&useSSL=false
+#    type: com.zaxxer.hikari.HikariDataSource # 数据源类型
+#    driver-class-name: com.mysql.jdbc.Driver # MySql的驱动
+#    username: sw # 数据库账号
+#    password: JfAQbmCa3BPnsyHE # 数据库密码
+  # Redis配置
+  redis:
+    host: localhost   # Redis服务地址
+    port: 6379        # Redis端口
+    password:         # Redis密码
+    database: 0       # 数据库索引
+
+
+
+
+#  # MQTT配置（统一使用层级结构）
+##mqtt数据配置
+#badao-mqtt:
+#  host: 127.0.0.1
+#  port: 1883
+#  user: admin
+#  password: wyf123456
+
+## application.yml
+#server:
+#  port: 8443  # 启用 HTTPS 需使用 443 或其他非 80 端口
+#  ssl:
+#    enabled: true  # 显式启用 SSL（可选，默认 true）
+#    key-store-type: PKCS12
+#    key-store: classpath:keystore.p12  # 支持 .p12 或 .pfx
+#    key-store-password: "123456"  # 密码必须与证书生成时一致
+#    key-alias: "mydomain"  # 别名需匹配证书内条目
